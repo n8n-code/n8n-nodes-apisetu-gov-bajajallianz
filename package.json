@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-bajajallianz",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "BAGIC issues health, car, two-wheeler, and property insurance policies for citizen access.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-bajajallianz",
